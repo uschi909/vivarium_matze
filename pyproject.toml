@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vivarium"
+version = "0.1.0"
+description = "A constrained artificial-life city simulation prototype."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "pygame-ce>=2.5",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+vivarium = "vivarium.main:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/vivarium"]

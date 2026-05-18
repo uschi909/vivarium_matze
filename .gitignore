@@ -1,0 +1,15 @@
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+data/runs/
+data/genomes/
+data/preferences/
+data/ratings/
